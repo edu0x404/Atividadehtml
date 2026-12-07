@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu com HTML e CSS</title>
+    <link rel="stylesheet" href="style-menu-02.css">
+</head>
+<body>
+    <header>
+    <nav>
+    <div class="logo">
+        <img src="imagens/logomodelo.jpg" alt="Minha marca">
+    </div>
+    <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Serviços</a></li>
+        <li><a href="#">Contato</a></li>
+    </ul>
+    </nav>
+    </header>
+    <main>
+        <section class="banner">
+            <h2>
+            os melhores Youtuber da história
+            </h2>
+        </section>
+        <section class="galeria"> 
+                <div><img src="imagens/caveiragames.jpg" alt="renanpley"> </div>
+                <div><img src="imagens/inutilismo.jpg" alt="inutilismo"> </div>
+                <div><img src="imagens/olhos.jpg" alt="zoio"> </div>
+                <div><img src="imagens/ronaldinho.jpg" alt="ronaldinho"> </div>
+                <div><img src="imagens/davy.jpg" alt="davy"> </div>
+                <div><img src="imagens/luan.jpg" alt="luan"> </div>
+        </section>
+    </main>
+    <form action="enviar.php" method="post" class="form">
+        <label for="Qual o melhor Youtuber?">Qual o melhor Youtuber pra mofi?</label>
+        <input type="text" id="nome" name="qual-o-melhor-youtuber" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" required></textarea>
+        <button class="botão" type="submit">Enviar</button>
+        <div class="sexo">
+            <label for="sexo">Sexo:</label>
+            <input type="radio" name="sexo" value="masculino">Masculino
+            <input type="radio" name="sexo" value="feminino">Feminino
+        </div>
+    </form>
+    <footer class="rodape">
+       <div class="coluna-lateral">
+        <h3>Carlin</h3>
+        <p>Premiere Rua 3, 52</p>
+        </div>
+        <div class="coluna-central">
+            <h3>Renanpley</h3>
+            <p>pai quem foi?</p>
+       </div>
+       <div class="coluna-lateral">
+        <h3>Weverton</h3>
+        <p>Rua Luiz Gomes De Araújo, 209</p>
+        </div>
+    </footer>
+</body>
+</html>
